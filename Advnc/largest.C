@@ -10,7 +10,7 @@ int main(){
     return 0;
     
 }
-
+  
 void Comp(int a, int b, int c, float Avg){
     Avg = (a+b+c)/3;
     if (a>b && a>c){
@@ -24,6 +24,6 @@ void Comp(int a, int b, int c, float Avg){
         printf("The greatest number is %d", c);
 
     }
-    else
+    else 
     printf("All three of them are same");
 }
